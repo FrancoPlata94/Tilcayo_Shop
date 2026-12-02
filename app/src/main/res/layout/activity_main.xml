@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_main_glass_gradient">
+
+    <!-- CAPA 1: CAPA DE CONTENIDO (Full-bleed Edge-to-Edge) -->
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Scroll Edge Effect: difuminado gradual superior e inferior -->
+    <View
+        android:id="@+id/topScrollEdgeScrim"
+        android:layout_width="match_parent"
+        android:layout_height="96dp"
+        android:layout_gravity="top"
+        android:background="@drawable/bg_scroll_edge_top"
+        android:clickable="false"
+        android:focusable="false"
+        android:importantForAccessibility="no" />
+
+    <View
+        android:id="@+id/bottomScrollEdgeScrim"
+        android:layout_width="match_parent"
+        android:layout_height="112dp"
+        android:layout_gravity="bottom"
+        android:background="@drawable/bg_scroll_edge_bottom"
+        android:clickable="false"
+        android:focusable="false"
+        android:importantForAccessibility="no" />
+
+    <!-- CAPA 2: CAPA FUNCIONAL (Liquid Glass Regular) -->
+    <com.umsa.tilcayoshop.core.ui.GlassSurfaceView
+        android:id="@+id/headerGlassBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="14dp"
+        android:elevation="8dp"
+        app:glassCornerRadius="@dimen/radius_pill"
+        app:glassVariant="regular">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:minHeight="60dp"
+            android:orientation="horizontal"
+            android:paddingStart="10dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="6dp">
+
+            <LinearLayout
+                android:id="@+id/perfilRapidoBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:gravity="center_vertical"
+                android:minHeight="48dp"
+                android:orientation="horizontal">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    app:cardBackgroundColor="@color/surface_secondary"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="@color/border_strong"
+                    app:strokeWidth="1dp">
+
+                    <ImageView
+                        android:id="@+id/headerAvatarImage"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:contentDescription="Avatar de usuario"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/ic_logo_tilcayo" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/saludoText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="Hola, bienvenido"
+                        android:textColor="@color/text_primary"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/headerSubtitulo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="Toca para gestionar cuenta"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="11sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/rolPillBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_pill_cyan"
+                android:minWidth="48dp"
+                android:minHeight="48dp"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:text="Comprador"
+                android:textAllCaps="false"
+                android:textColor="@color/accent_cyan"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <ImageButton
+                android:id="@+id/menuBtn"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/bg_chip"
+                android:contentDescription="Menú y configuración"
+                android:padding="12dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_menu"
+                app:tint="@color/text_primary" />
+        </LinearLayout>
+    </com.umsa.tilcayoshop.core.ui.GlassSurfaceView>
+
+    <!-- Floating Liquid Glass Pill Tab Bar -->
+    <com.umsa.tilcayoshop.core.ui.FloatingGlassNavBar
+        android:id="@+id/floatingNavBar"
+        android:layout_width="match_parent"
+        android:layout_height="66dp"
+        android:layout_gravity="bottom"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="14dp" />
+
+    <!-- Asistente Flotante Liquid Glass -->
+    <TextView
+        android:id="@+id/asistenteGlobo"
+        android:layout_width="196dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_speech_bubble"
+        android:elevation="10dp"
+        android:paddingStart="12dp"
+        android:paddingTop="9dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="9dp"
+        android:text="¡Hola! ¿Necesitas ayuda? 🐾"
+        android:textColor="@color/text_primary"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+    <com.umsa.tilcayoshop.core.ui.GlassSurfaceView
+        android:id="@+id/asistenteBubble"
+        android:layout_width="58dp"
+        android:layout_height="58dp"
+        android:elevation="12dp"
+        app:glassCornerRadius="29dp"
+        app:glassVariant="regular">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            app:cardBackgroundColor="@color/surface_card"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/accent_cyan_border"
+            app:strokeWidth="1dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Asistente Gato Tilcayo"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_logo_tilcayo" />
+        </com.google.android.material.card.MaterialCardView>
+    </com.umsa.tilcayoshop.core.ui.GlassSurfaceView>
+</FrameLayout>

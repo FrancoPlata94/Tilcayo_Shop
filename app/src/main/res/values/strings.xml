@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TILCAYO SHOP</string>
+    <string name="title_inicio">Inicio</string>
+    <string name="title_catalogo">Catálogo</string>
+    <string name="title_pedidos">Pedidos</string>
+    <string name="title_perfil">Perfil</string>
+
+    <!-- Codigos guardados en la columna categoria de public.articulos -->
+    <string-array name="categorias_articulo">
+        <item>ROPA</item>
+        <item>CELULARES</item>
+        <item>ELECTRONICA</item>
+        <item>ELECTRODOMESTICOS</item>
+        <item>COLLARES_JOYERIA</item>
+        <item>ACCESORIOS</item>
+        <item>PELUCHES</item>
+        <item>OTROS</item>
+    </string-array>
+
+    <string-array name="incrementos">
+        <item>5</item>
+        <item>10</item>
+        <item>20</item>
+    </string-array>
+
+    <string-array name="ciudades_bolivia">
+        <item>La Paz</item>
+        <item>El Alto</item>
+        <item>Cochabamba</item>
+        <item>Santa Cruz</item>
+        <item>Oruro</item>
+        <item>Potosí</item>
+        <item>Tarija</item>
+        <item>Sucre</item>
+        <item>Beni</item>
+        <item>Pando</item>
+    </string-array>
+</resources>

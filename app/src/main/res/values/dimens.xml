@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 4/8dp Spatial Grid -->
+    <dimen name="space_xxs">2dp</dimen>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">12dp</dimen>
+    <dimen name="space_lg">16dp</dimen>
+    <dimen name="space_xl">20dp</dimen>
+    <dimen name="space_2xl">24dp</dimen>
+    <dimen name="space_3xl">32dp</dimen>
+
+    <!-- Concentric Continuous-Feel Corner Radii -->
+    <dimen name="radius_sheet">28dp</dimen>
+    <dimen name="radius_glass_bar">28dp</dimen>
+    <dimen name="radius_card">22dp</dimen>
+    <dimen name="radius_card_inner">14dp</dimen>
+    <dimen name="radius_control">14dp</dimen>
+    <dimen name="radius_badge">10dp</dimen>
+    <dimen name="radius_pill">999dp</dimen>
+
+    <!-- WCAG 2.2 AA Touch Target & Floating Layer Clearances -->
+    <dimen name="touch_target_min">48dp</dimen>
+    <dimen name="floating_header_clearance">84dp</dimen>
+    <dimen name="floating_nav_clearance">108dp</dimen>
+    <dimen name="glass_blur_regular">24dp</dimen>
+    <dimen name="glass_blur_clear">12dp</dimen>
+    <dimen name="hairline_stroke">1dp</dimen>
+</resources>

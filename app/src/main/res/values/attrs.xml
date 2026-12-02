@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="GlassSurfaceView">
+        <attr name="glassVariant" format="enum">
+            <enum name="regular" value="0" />
+            <enum name="clear" value="1" />
+        </attr>
+        <attr name="glassCornerRadius" format="dimension" />
+    </declare-styleable>
+</resources>

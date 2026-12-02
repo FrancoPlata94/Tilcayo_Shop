@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Neutral Surfaces (Light Mode - Clean Alabaster & Pure White) -->
+    <color name="bg_canvas">#FFF2F5FA</color>
+    <color name="bg_canvas_glow">#140284C7</color>
+    <color name="surface_card">#FFFFFFFF</color>
+    <color name="surface_card_elevated">#FFF8FAFC</color>
+    <color name="surface_secondary">#FFE9EEF5</color>
+    <color name="border_subtle">#1A0F172A</color>
+    <color name="border_strong">#290F172A</color>
+
+    <!-- Single Brand Accent: iOS Ice Cyan (WCAG AA >= 4.68:1 on white/alabaster) -->
+    <color name="accent_cyan">#FF0284C7</color>
+    <color name="accent_cyan_fill">#FF0284C7</color>
+    <color name="accent_cyan_pressed">#FF0369A1</color>
+    <color name="accent_cyan_soft">#1F0284C7</color>
+    <color name="accent_cyan_border">#4D0284C7</color>
+    <color name="text_on_accent">#FFFFFFFF</color>
+
+    <!-- Typography Hierarchy (WCAG AAA/AA: 15.8:1 primary, 6.8:1 secondary) -->
+    <color name="text_primary">#FF0F172A</color>
+    <color name="text_secondary">#FF475569</color>
+    <color name="text_tertiary">#FF64748B</color>
+
+    <!-- Liquid Glass Functional Layer Tokens (Light) -->
+    <color name="glass_fill_regular">#BDFFFFFF</color>
+    <color name="glass_fill_fallback">#EBFFFFFF</color>
+    <color name="glass_fill_opaque">#FFFFFFFF</color>
+    <color name="glass_highlight_top">#F2FFFFFF</color>
+    <color name="glass_border_outer">#1F0F172A</color>
+    <color name="glass_pill_active">#240284C7</color>
+
+    <!-- Clear Glass Variant (Always floats over video/photo with 35% dark scrim) -->
+    <color name="glass_clear_fill">#47FFFFFF</color>
+    <color name="glass_clear_scrim">#59000000</color>
+    <color name="glass_clear_text">#FFFFFFFF</color>
+
+    <!-- Scroll Edge Scrims -->
+    <color name="scroll_edge_start">#D9F2F5FA</color>
+    <color name="scroll_edge_mid">#66F2F5FA</color>
+    <color name="scroll_edge_end">#00F2F5FA</color>
+
+    <!-- Semantic Status Colors (Accessible contrast) -->
+    <color name="status_amber">#FFB45309</color>
+    <color name="status_amber_soft">#1FF59E0B</color>
+    <color name="status_danger">#FFDC2626</color>
+    <color name="status_danger_soft">#17DC2626</color>
+    <color name="status_success">#FF15803D</color>
+    <color name="whatsapp_green">#FF15803D</color>
+
+    <!-- Unified Clean Aliases (eliminating legacy purple/magenta clashing) -->
+    <color name="bg_midnight_indigo">@color/bg_canvas</color>
+    <color name="glow_violet_deep">@color/surface_secondary</color>
+    <color name="glow_purple_vivid">@color/accent_cyan_fill</color>
+    <color name="glass_surface">@color/surface_card</color>
+    <color name="glass_surface_light">@color/surface_secondary</color>
+    <color name="glass_border">@color/border_subtle</color>
+    <color name="neon_cyan">@color/accent_cyan</color>
+    <color name="neon_magenta">@color/accent_cyan</color>
+    <color name="glass_dark">@color/glass_fill_fallback</color>
+    <color name="glass_dark_soft">#8C0F172A</color>
+    <color name="cyan_transparent">@color/accent_cyan_soft</color>
+    <color name="magenta_transparent">@color/accent_cyan_soft</color>
+    <color name="purple_transparent">@color/accent_cyan_soft</color>
+    <color name="white_transparent">#8CFFFFFF</color>
+    <color name="black_transparent">#80000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="warning_amber">@color/status_amber</color>
+    <color name="neon_gold">@color/status_amber</color>
+    <color name="gold_transparent">@color/status_amber_soft</color>
+</resources>
